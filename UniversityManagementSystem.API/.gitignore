@@ -1,0 +1,9 @@
+﻿# Ignore build artifacts
+bin/
+obj/
+
+# Ignore Visual Studio temporary configurations
+.vs/
+
+# Ignore sensitive app settings if they contain real secrets
+appsettings.Development.json
